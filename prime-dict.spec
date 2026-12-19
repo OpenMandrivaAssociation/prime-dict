@@ -4,7 +4,7 @@
 Name:		prime-dict
 Summary:	Dictionaries for PRIME
 Version:	1.0.0
-Release:	11.%{date}.2
+Release:	11.%{date}.3
 URL:		https://sourceforge.jp/projects/prime/
 License:	GPL
 Group:		System/Internationalization
